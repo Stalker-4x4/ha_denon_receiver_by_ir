@@ -1,0 +1,22 @@
+media_player:
+  - platform: denon_ir
+    unique_id: "denon_avr_1611"
+    name: Denon AVR-1611
+    tasmota_device_topic: "tasmota_E4E92F"
+    device_class: speaker
+    ir_commands:
+      'power_on': '{"Protocol":"DENON","Bits":48,"Data":"0x2A4C02840086","DataLSB":"0x543240210061","Repeat":0}'
+      'power_off': '{"Protocol":"DENON","Bits":48,"Data":"0x2A4C028C008E","DataLSB":"0x543240310071","Repeat":0}'
+      'volume_up': '{"Protocol":"DENON","Bits":48,"Data":"0x2A4C0280E86A","DataLSB":"0x543240011756","Repeat":0}'
+      'volume_down': '{"Protocol":"DENON","Bits":48,"Data":"0x2A4C0288E862","DataLSB":"0x543240111746","Repeat":0}'
+      'mute': '{"Protocol":"DENON","Bits":48,"Data":"0x2A4C0284E86E","DataLSB":"0x543240211776","Repeat":0}'
+      sources:
+        TV: '{"Protocol":"DENON","Bits":48,"Data":"0x2A4C0284B432","DataLSB":"0x543240212D4C","Repeat":0}'
+        TUNER: '{"Protocol":"DENON","Bits":48,"Data":"0x2A4C028F34B9","DataLSB":"0x543240F12C9D","Repeat":0}'
+        DVD: '{"Protocol":"DENON","Bits":48,"Data":"0x2A4C0280B436","DataLSB":"0x543240012D6C","Repeat":0}'
+        BD: '{"Protocol":"DENON","Bits":48,"Data":"0x2A4C0288B43E","DataLSB":"0x543240112D7C","Repeat":0}'
+        DOCK: '{"Protocol":"DENON","Bits":48,"Data":"0x2A4C028B34BD","DataLSB":"0x543240D12CBD","Repeat":0}'
+        SATCBL: '{"Protocol":"DENON","Bits":48,"Data":"0x2A4C028CB43A","DataLSB":"0x543240312D5C","Repeat":0}'
+        SATTU: '{"Protocol":"DENON","Bits":48,"Data":"0x2A4C0281D457","DataLSB":"0x543240812BEA","Repeat":0}'
+        GAME: '{"Protocol":"DENON","Bits":48,"Data":"0x2A4C028AB43C","DataLSB":"0x543240512D3C","Repeat":0}'
+        VAUX: '{"Protocol":"DENON","Bits":48,"Data":"0x2A4C0289B43F","DataLSB":"0x543240912DFC","Repeat":0}'

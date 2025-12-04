@@ -1,0 +1,9 @@
+{
+  "domain": "denon_ir",
+  "name": "Denon IR Media Player",
+  "documentation": "https://github.com/your-repo/denon_ir_media_player",
+  "dependencies": ["mqtt"],
+  "codeowners": ["@your-github-username"],
+  "requirements": [],
+  "version": "1.1.0"
+}
